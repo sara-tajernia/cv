@@ -1,0 +1,133 @@
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+% Visual basis: the supplied ModernCV banking template.
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+\nopagenumbers
+
+\usepackage[left=1.35cm,right=1.35cm,top=0.75cm,bottom=0.9cm]{geometry}
+\usepackage{xpatch}
+
+% Keep the template's centered title treatment while preserving semantic name fields.
+\makeatletter
+\xpatchcmd\makehead
+  {\titlestyle{~|~\@title}}
+  {\newline\titlestyle{\@title}}
+  {}{}
+\makeatother
+
+\AtBeginDocument{%
+  \hypersetup{
+    linkcolor=color1,
+    urlcolor=color1,
+    pdfauthor={Sara Tajernia},
+    pdftitle={Sara Tajernia - Educational CV},
+    pdfsubject={Educational and research curriculum vitae}
+  }%
+}
+
+\name{Sara}{Tajernia}
+\title{MSc Student in Artificial Intelligence}
+\phone[mobile]{+39 352 024 9235}
+\email{tajernia.sara@gmail.com}
+\homepage[https]{sara-tajernia.github.io/educational/}
+\social[github]{sara-tajernia}
+
+\newcommand{\sourceLink}[2]{\href{#1}{\textcolor{color1}{#2}}}
+
+\begin{document}
+\makecvtitle
+\vspace{-1.4em}
+
+\section{Academic Profile}
+MSc student in Artificial Intelligence at the University of Bologna with research interests in
+computer vision, data science, and machine learning. Research experience includes offline
+reinforcement learning with Decision Transformers and vision-based drone control. Applied work
+includes retrieval-augmented generation, lip-sync video synthesis, and video super-resolution.
+
+\section{Education}
+\cventry{Sep 2025 -- Present}{Master's Degree}{University of Bologna}{Artificial Intelligence}{}{% 
+\begin{itemize}
+  \item First-semester GPA: 30/30.
+\end{itemize}}
+
+\cventry{Sep 2019 -- 2024}{Bachelor's Degree}{Amirkabir University of Technology}{Computer Engineering}{}{% 
+\begin{itemize}
+  \item GPA: 3.36/4; final-year GPA: 3.9/4.
+\end{itemize}}
+
+\section{Research Interests}
+\cvitem{}{Computer Vision \quad Data Science \quad Machine Learning}
+
+\section{Research Experience}
+\cventry{Aug 2023 -- 2024}{Research Project}{Decision Transformer}{Amirkabir University, Tehran, Iran}{}{% 
+\begin{itemize}
+  \item Adapted Decision Transformer (GPT-style) architectures for sequential decision-making in
+        offline reinforcement learning.
+  \item Analyzed optimization strategies for model convergence and evaluated performance against
+        traditional reinforcement-learning baselines.
+\end{itemize}}
+
+\cventry{May 2023 -- May 2024}{Research Project}{Vision-Based Drone Control Using Hand Gestures}{Amirkabir University, Tehran, Iran}{}{% 
+\begin{itemize}
+  \item Developed a low-latency perception prototype using OpenCV and MediaPipe for real-time
+        gesture detection and motion tracking.
+  \item Designed time-dependent algorithms and a custom CNN in PyTorch to classify hand gestures
+        for drone control.
+  \item Supervisor: Prof. Mehdi Javanmardi. \sourceLink{https://github.com/sara-tajernia/hand-gesture-control_drone}{GitHub} \enspace
+        \sourceLink{https://www.aparat.com/v/chgtnhm}{Video}
+\end{itemize}}
+
+\section{Teaching Assistance}
+\cvitem{Spring 2024}{\textbf{Embedded and Real-time Systems} -- Prof. Hamed Farbeh}
+\cvitem{Spring 2024}{\textbf{Cloud Computing} -- Prof. Ahmad Javadi}
+\cvitem{Fall 2023}{\textbf{Algorithm Design} -- Prof. Alireza Bagheri and Prof. Sajad Shirali Shahreza}
+\cvitem{Fall 2023}{\textbf{Microprocessor Lab} -- Prof. Hamed Farbeh}
+\cvitem{Spring 2023}{\textbf{Data Structures and Algorithm Design} -- Prof. Sajad Shirali Shahreza}
+\cvitem{Spring 2022}{\textbf{Algorithm Design} -- Prof. Alireza Bagheri}
+\cvitem{Spring 2022}{\textbf{Microprocessor} -- Prof. Hamed Farbeh}
+
+\newpage
+{\small\color{color2}Sara Tajernia \hfill Educational CV}\par
+\vspace{0.35em}
+
+\section{Applied AI Experience}
+\cventry{Apr 2025 -- Oct 2025}{AI Developer}{Barsa Novin Ray Company}{Tehran, Iran}{}{% 
+\begin{itemize}
+  \item Worked on retrieval-augmented generation for lexical and conceptual retrieval and on
+        chatbot development.
+  \item Adapted vision-language and foundation models for scene interpretation and integrated
+        multimodal visual and textual data streams into functional prototypes.
+  \item \sourceLink{https://barsasoft.com/barsa-system-builder/ai}{Company AI website}
+\end{itemize}}
+
+\cventry{Jun 2021 -- Mar 2022}{Machine Learning and Data Science Developer}{Farazpardazan Company}{Tehran, Iran}{}{% 
+\begin{itemize}
+  \item Implemented GAN-based lip synchronization using Wav2Lip in TensorFlow.
+  \item Applied deep learning and residual learning to video super-resolution.
+\end{itemize}}
+
+\section{Selected Academic Projects}
+\cvitem{Jun 2023}{\textbf{Data Mining} -- Data preprocessing with scikit-learn and Pandas; machine-learning and deep-learning models for classification and house-price prediction; K-means clustering; and Spotify analysis. \sourceLink{https://github.com/sara-tajernia/data_mining}{GitHub}}
+
+\cvitem{Sep 2022}{\textbf{Bioinformatics} -- Multiple sequence alignment using amino-acid scoring and substring search; protein sequence alignment using A* and block optimization. \sourceLink{https://github.com/sara-tajernia/Bioinformatics}{GitHub}}
+
+\cvitem{Oct 2021}{\textbf{CI Neuroevolution Game} -- Neural-network design, training, and evolutionary optimization for game improvement. \sourceLink{https://github.com/sara-tajernia/CI_NeuroevolutionGame}{GitHub}}
+
+\cvitem{Sep 2021}{\textbf{Fuzzy Controller} -- Fuzzy control for an inverted-pendulum mechatronics challenge. \sourceLink{https://github.com/sara-tajernia/Fuzzy-Controller}{GitHub}}
+
+\cvitem{Aug 2021}{\textbf{Fruits Classification} -- Feedforward fully connected neural network for fruit classification. \sourceLink{https://github.com/sara-tajernia/Fruits-Classification}{GitHub}}
+
+\cvitem{Feb 2021}{\textbf{NLP} -- Interactive unigram and bigram classification of positive and negative movie reviews. \sourceLink{https://github.com/sara-tajernia/NLP}{GitHub}}
+
+\section{Technical Skills}
+\cvitem{Programming}{Python, Java, C, JavaScript}
+\cvitem{Machine Learning}{PyTorch, TensorFlow, scikit-learn, Keras, Hugging Face, LangChain}
+\cvitem{Vision and Data}{OpenCV, MediaPipe, Pandas, NumPy, FAISS, semantic search}
+\cvitem{Tools and Systems}{Git, LaTeX, Bash, Linux, Docker}
+
+\section{Languages}
+\cvitem{Persian}{Native}
+\cvitem{English}{TOEFL iBT: 88 (Reading: 18, Listening: 22, Speaking: 22, Writing: 26)}
+
+\end{document}

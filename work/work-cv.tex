@@ -1,0 +1,98 @@
+\PassOptionsToPackage{pdfpagelabels=false}{hyperref}
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+% Visual basis: the supplied cv.tex template.
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+\nopagenumbers{}
+
+\usepackage{xcolor}
+\definecolor{thirdcol}{HTML}{3873B2}
+\definecolor{color1}{HTML}{3873B2}
+\usepackage[left=1.35cm,right=1.35cm,top=0.45cm,bottom=0.55cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xpatch}
+\xpatchcmd\cventry{,}{}{}{}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=thirdcol,
+  urlcolor=thirdcol,
+  pdfauthor={Sara Tajernia},
+  pdftitle={Sara Tajernia - Work CV},
+  pdfsubject={Artificial Intelligence and Machine Learning},
+  unicode=true
+}
+
+\setlist[itemize]{leftmargin=1.25em,itemsep=0.05em,topsep=0.12em,parsep=0pt,partopsep=0pt}
+\setlength{\hintscolumnwidth}{3.2cm}
+\setlength{\emergencystretch}{2em}
+
+\name{Sara}{Tajernia}
+\title{AI Developer}
+\phone[mobile]{+39 352 024 9235}
+\email{tajernia.sara@gmail.com}
+\homepage{sara-tajernia.github.io}
+\social[github]{sara-tajernia}
+
+\begin{document}
+\makecvtitle
+\vspace{-2.45em}
+
+\section{Profile}
+AI Developer and MSc student in Artificial Intelligence at the University of Bologna. Experience with low-latency computer vision, foundation models, multimodal vision-language systems, retrieval-augmented generation (RAG), and practical industrial AI applications.
+
+\section{Technical Skills}
+\cvitem{Programming}{Python, Java, C, JavaScript}
+\cvitem{AI \& Computer Vision}{PyTorch, TensorFlow, motion tracking, temporal analysis, vision-language models}
+\cvitem{Generative AI \& LLMs}{Foundation models, RAG pipelines, LangChain, multimodal AI, Hugging Face}
+\cvitem{Data \& Embeddings}{Pandas, NumPy, vector databases (FAISS), semantic search, data simulation}
+\cvitem{Systems \& Deployment}{Docker, real-time processing, low-latency pipelines, Linux, Git}
+
+\section{Research and Work Experience}
+
+\cventry{Apr 2025 -- Oct 2025}{AI Developer}{Barsa Novin Ray Company}{}{}{%
+\href{https://barsasoft.com/barsa-system-builder/ai}{Company website}
+\begin{itemize}
+  \item Developed AI pipelines for practical challenges, adapting vision-language and foundation models for complex scene interpretation and real-world visual reasoning.
+  \item Engineered RAG pipelines and integrated multimodal features for analyzing dynamic visual and textual data streams.
+  \item Moved beyond static benchmarks to production-ready AI adaptations deployed in functional prototypes.
+\end{itemize}}
+
+\cventry{May 2023 -- May 2024}{Vision-Based Drone Control Using Hand Gestures}{Amirkabir University}{}{}{%
+\href{https://github.com/sara-tajernia/hand-gesture-control_drone}{GitHub repository} \enspace|\enspace
+\href{https://www.aparat.com/v/chgtnhm}{Video}
+\begin{itemize}
+  \item Developed a low-latency perception prototype with OpenCV and MediaPipe for dynamic scene interpretation and real-time motion tracking.
+  \item Designed time-dependent algorithms and a custom CNN architecture in PyTorch to classify hand gestures while processing visual data in real time.
+  \item Translated visual reasoning into low-latency maneuvers for real-world drone control.
+  \item Supervisor: Prof. Mehdi Javanmardi.
+\end{itemize}}
+
+\cventry{Aug 2023 -- 2024}{Decision Transformer Research}{Amirkabir University}{}{}{%
+\begin{itemize}
+  \item Conducted research on Offline Reinforcement Learning by adapting Decision Transformer (GPT-style) architectures for sequential decision-making tasks.
+  \item Analyzed optimization strategies to improve model convergence and evaluated performance against traditional reinforcement-learning baselines for potential academic publication.
+\end{itemize}}
+
+\cventry{Jun 2021 -- Mar 2022}{Machine Learning and Data Science Developer}{Farazpardazan Company}{}{}{%
+\begin{itemize}
+  \item Implemented GAN-based architectures, including Wav2Lip, in TensorFlow to generate synchronized lip movements for video speech synthesis.
+  \item Applied deep-learning methods for video super-resolution, using residual learning to improve frame quality and clarity in low-resolution content.
+\end{itemize}}
+
+\section{Teaching Assistance}
+\cvitem{2022 -- 2023}{\textbf{Algorithm Design and Data Structures} -- Prof. Alireza Bagheri and Prof. Sajad Shirali Shahreza}
+\cvitem{2022 -- 2024}{\textbf{Microprocessors, Embedded and Real-time Systems} -- Prof. Hamed Farbeh}
+\cvitem{Spring 2024}{\textbf{Cloud Computing} -- Prof. Ahmad Javadi}
+
+\section{Education}
+\cventry{Sep 2025 -- Present}{Master's Degree in Artificial Intelligence}{University of Bologna}{}{}{%
+First-semester GPA: 30/30.}
+
+\cventry{Sep 2019 -- 2024}{Bachelor's Degree in Computer Engineering}{Amirkabir University of Technology}{}{}{%
+GPA: 3.36/4. GPA over the last year: 3.9/4.}
+
+\cvitem{Languages}{Persian (Native); English (TOEFL iBT: 88)}
+
+\end{document}
