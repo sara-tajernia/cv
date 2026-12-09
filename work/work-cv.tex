@@ -13,8 +13,7 @@
 \usepackage{enumitem}
 \usepackage{xpatch}
 \xpatchcmd\cventry{,}{}{}{}
-\usepackage{hyperref}
-\hypersetup{
+\AtEndPreamble{\hypersetup{
   colorlinks=true,
   linkcolor=thirdcol,
   urlcolor=thirdcol,
@@ -22,7 +21,7 @@
   pdftitle={Sara Tajernia - Work CV},
   pdfsubject={Artificial Intelligence and Machine Learning},
   unicode=true
-}
+}}
 
 \setlist[itemize]{leftmargin=1.25em,itemsep=0.05em,topsep=0.12em,parsep=0pt,partopsep=0pt}
 \setlength{\hintscolumnwidth}{3.2cm}
