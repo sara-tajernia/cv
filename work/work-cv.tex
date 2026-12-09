@@ -39,23 +39,25 @@
 \vspace{-2.45em}
 
 \section{Profile}
-AI Developer and MSc student in Artificial Intelligence at the University of Bologna. Experience with low-latency computer vision, foundation models, multimodal vision-language systems, retrieval-augmented generation (RAG), and practical industrial AI applications.
+AI Developer and MSc student in Artificial Intelligence at the University of Bologna, focused on building robust machine learning and computer vision systems for real-world applications. Experienced in low-latency, real-time vision systems, RAG pipelines, LLM fine-tuning, and multimodal AI applications.
 
 \section{Technical Skills}
-\cvitem{Programming}{Python, Java, C, JavaScript}
-\cvitem{AI \& Computer Vision}{PyTorch, TensorFlow, motion tracking, temporal analysis, vision-language models}
-\cvitem{Generative AI \& LLMs}{Foundation models, RAG pipelines, LangChain, multimodal AI, Hugging Face}
-\cvitem{Data \& Embeddings}{Pandas, NumPy, vector databases (FAISS), semantic search, data simulation}
-\cvitem{Systems \& Deployment}{Docker, real-time processing, low-latency pipelines, Linux, Git}
+\cvitem{Programming}{Python, SQL, Java, C, object-oriented programming}
+\cvitem{NLP \& LLMs}{RAG pipelines, LLM integration and fine-tuning, embeddings, LangChain, LlamaIndex, n-gram models}
+\cvitem{Computer Vision}{OpenCV, MediaPipe, CNNs, image processing, real-time vision pipelines, Hough transform}
+\cvitem{Machine Learning}{PyTorch, TensorFlow, scikit-learn, Keras, deep learning}
+\cvitem{Data}{Data pipelines, Pandas, NumPy, FAISS, vector databases, BM25 hybrid search}
+\cvitem{Tools}{Linux, Docker, Git, Bash, Streamlit}
 
 \section{Research and Work Experience}
 
 \cventry{Apr 2025 -- Oct 2025}{AI Developer}{Barsa Novin Ray Company}{}{}{%
 \href{https://barsasoft.com/barsa-system-builder/ai}{Company website}
 \begin{itemize}
-  \item Developed AI pipelines for practical challenges, adapting vision-language and foundation models for complex scene interpretation and real-world visual reasoning.
-  \item Engineered RAG pipelines and integrated multimodal features for analyzing dynamic visual and textual data streams.
-  \item Moved beyond static benchmarks to production-ready AI adaptations deployed in functional prototypes.
+  \item Designed and implemented data pipelines for document ingestion, preprocessing, and embedding generation across large knowledge bases.
+  \item Built a hybrid search system combining BM25 lexical indexing with FAISS vector search to query large document collections.
+  \item Integrated multiple LLMs (ChatGPT, DeepSeek, Llama, Gemini) into a multimodal chatbot able to process PDFs and images.
+  \item Fine-tuned large language models for domain-specific tasks and built Streamlit interfaces for AI applications.
 \end{itemize}}
 
 \cventry{May 2023 -- May 2024}{Vision-Based Drone Control Using Hand Gestures}{Amirkabir University}{}{}{%
@@ -78,6 +80,24 @@ AI Developer and MSc student in Artificial Intelligence at the University of Bol
 \begin{itemize}
   \item Implemented GAN-based architectures, including Wav2Lip, in TensorFlow to generate synchronized lip movements for video speech synthesis.
   \item Applied deep-learning methods for video super-resolution, using residual learning to improve frame quality and clarity in low-resolution content.
+\end{itemize}}
+
+\section{Selected Projects}
+\cventry{May 2026}{Euro Coin Detection and Counting}{University of Bologna}{}{}{%
+\href{https://github.com/sara-tajernia/UNIBO_IPCV_Coin_Detection}{GitHub repository}
+\begin{itemize}
+  \item Fully classical computer vision pipeline: gradient Hough circles, objectness scoring with NMS, HSV/Lab material gating, and ORB, RootSIFT, and HOG descriptors to recognise denominations and compute the total value.
+\end{itemize}}
+
+\cventry{May 2026}{Jigsaw Puzzle Reconstruction}{University of Bologna}{}{}{%
+\href{https://github.com/sara-tajernia/UNIBO_DL_Jigsaw_Puzzle}{GitHub repository}
+\begin{itemize}
+  \item CNN encoder with self- and cross-attention and a convolutional decoder that rebuilds a 96x96 image from 9 shuffled patches; test MAE 0.103 against a 0.182 baseline.
+\end{itemize}}
+
+\cventry{May 2026}{Fine-grained Aircraft Classification}{University of Bologna}{}{}{%
+\begin{itemize}
+  \item CNN trained from scratch in PyTorch on 100 aircraft variants with ablations on augmentation, mixup, label smoothing, dropout, and batch norm; fine-tuned ResNet-18 for comparison.
 \end{itemize}}
 
 \section{Teaching Assistance}
